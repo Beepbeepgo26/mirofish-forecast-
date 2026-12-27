@@ -3,7 +3,7 @@
 **This is the STANDALONE FORECASTING app. NOT mirofish-trading.**
 
 ## Repo Identification
-- Local path: `/Users/sam/Desktop/mirofish-forecast/`
+- Local path: `/Users/sam/Documents/Claude/Projects/mirofish-forecast/`
 - GitHub: `github.com/Beepbeepgo26/mirofish-forecast-`
 - Cloud Run service: `mirofish-forecast` (us-west2)
 - Live URL: `https://mirofish-forecast-238599093681.us-west2.run.app/`
@@ -30,7 +30,7 @@ Natural language forecasting for ES futures (ES-only: NQ/CL/GC are disabled pend
 
 ## Before Making Changes
 Confirm you are working in this repo by checking:
-1. Path starts with `/Users/sam/Desktop/mirofish-forecast/`
+1. Path starts with `/Users/sam/Documents/Claude/Projects/mirofish-forecast/`
 2. Package name is `mirofish_forecast` (with underscore)
 3. Cloud Run service target is `mirofish-forecast`
 
